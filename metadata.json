@@ -1,0 +1,6 @@
+{
+  "name": "FixFlow FieldOps — ระบบแจ้งซ่อมและบริการหลังการขาย",
+  "description": "ระบบ Helpdesk & Field Service พร้อมแดชบอร์ดภาพรวม แผนที่ GPS นำทางช่างภาคสนาม เชื่อมต่อ LINE LIFF & Webhook และแจ้งเตือนนัดหมายอัตโนมัติบน Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
